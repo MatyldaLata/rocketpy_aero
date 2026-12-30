@@ -52,14 +52,6 @@ Ważne:
 - ręczne nadpisania Cd w pliku są pomijane (`keep_overrides=True`, żeby je zachować),
 - argumentów geometrii (`fin_thickness` itd.) wtedy nie podajesz.
 
-## Jak to zostało sprawdzone
-
-- Sposób 1 w trybie `"24.12"` kontra OpenRocket 24.12: 80 losowych rakiet,
-  Ma 0.1-2.0, największa różnica Cd 0,16%.
-- Sposób 2: przykłady OpenRocket i pliki zespołu (24 pliki) z `.jar` 24.12.
-- Tryb `"26.11"` (domyślny): sprawdzony na węższym zestawie (rakieta zespołu,
-  porównanie z wynikami z OpenRocket 26.11). Sposób 2 nie był uruchamiany z `.jar` 26.11.
-
 ## Siła nośna i środek parcia
 
 Domyślnie (`lift=True`) `apply_aero` podmienia także powierzchnie nośne:
